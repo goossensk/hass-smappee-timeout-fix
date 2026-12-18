@@ -7,7 +7,7 @@
     "water.meters_leak_detection"
   ],
   "codeowners": [
-    "@bsmappee"
+    "@goossensk"
   ],
   "config_flow": true,
   "connectivity": [
@@ -18,7 +18,7 @@
   "dependencies": [
     "auth"
   ],
-  "documentation": "https://www.home-assistant.io/integrations/smappee",
+  "documentation": "https://github.com/goossensk/hass-smappee-timeout-fix",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
   "loggers": [
@@ -43,5 +43,5 @@
     }
   ],
   "version": "2026.12.2.1",
-  "issue_tracker": "https://github.com/home-assistant/core/issues/198980"
+  "issue_tracker": "https://github.com/goossensk/hass-smappee-timeout-fix/issues"
 }
