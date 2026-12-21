@@ -26,7 +26,7 @@
     "pysmappee"
   ],
   "requirements": [
-    "pysmappee==0.2.29"
+    "pysmappee-ng==0.3.0"
   ],
   "zeroconf": [
     {
@@ -42,6 +42,6 @@
       "type": "_ssh._tcp.local."
     }
   ],
-  "version": "2026.12.2.2",
+  "version": "2026.12.2.3",
   "issue_tracker": "https://github.com/goossensk/hass-smappee-timeout-fix/issues"
 }
